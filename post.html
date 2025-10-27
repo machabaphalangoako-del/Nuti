@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Recipe | NutriBites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="NutriBites" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="post.html">Add Recipe</a>
+      <a href="login.html" id="authLink">Login</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Share Your Recipe</h2>
+    <form id="recipeForm">
+      <input type="text" id="title" placeholder="Recipe Title" required><br>
+      <textarea id="description" placeholder="Short Description" required></textarea><br>
+      <textarea id="ingredients" placeholder="Ingredients (comma separated)" required></textarea><br>
+      <textarea id="steps" placeholder="Steps" required></textarea><br>
+      <input type="file" id="image" accept="image/*" required><br>
+      <button type="submit">Upload Recipe</button>
+    </form>
+  </section>
+
+  <script type="module" src="post.js"></script>
+</body>
+</html>
